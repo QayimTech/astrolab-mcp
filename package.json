@@ -1,0 +1,47 @@
+{
+  "name": "astrolab-mcp",
+  "version": "1.0.0",
+  "description": "Official Model Context Protocol (MCP) server for Astrolab — Verified MENA & GCC B2B Sales Intelligence across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, and Oman.",
+  "type": "module",
+  "main": "./bin/astrolab-mcp.js",
+  "bin": {
+    "astrolab-mcp": "./bin/astrolab-mcp.js"
+  },
+  "files": [
+    "bin/",
+    "server.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "astrolab",
+    "b2b",
+    "sales-intelligence",
+    "leads",
+    "mena",
+    "gcc",
+    "saudi-arabia",
+    "uae",
+    "jordan",
+    "ai-agents"
+  ],
+  "author": "Astrolab Team <support@astrolableads.com>",
+  "license": "MIT",
+  "homepage": "https://astrolableads.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/QayimTech/astrolab-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/QayimTech/astrolab-mcp/issues"
+  },
+  "scripts": {
+    "start": "node ./bin/astrolab-mcp.js",
+    "test": "node ./test/smoke.test.js"
+  }
+}

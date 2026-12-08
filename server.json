@@ -1,0 +1,44 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.astrolableads/astrolab-mcp",
+  "title": "Astrolab — MENA & GCC B2B Sales Intelligence",
+  "description": "Verified B2B company leads, direct corporate contact channels, and decision-makers across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, and Oman.",
+  "version": "1.0.0",
+  "websiteUrl": "https://astrolableads.com",
+  "repository": {
+    "url": "https://github.com/QayimTech/astrolab-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://astrolableads.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your scoped Astrolab API key (format: Bearer ast_live_...)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "astrolab-mcp",
+      "version": "1.0.0",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ASTROLAB_API_KEY",
+          "description": "Your scoped Astrolab API key (ast_live_...) generated from https://astrolableads.com",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

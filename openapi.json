@@ -1,0 +1,95 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Astrolab MENA & GCC B2B Sales Intelligence API (MCP JSON-RPC)",
+    "version": "2.2.0",
+    "description": "Search and retrieve verified B2B commercial contacts across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, and Oman. Strictly public commercial B2B records aligned with PDPL and GDPR.",
+    "contact": {
+      "name": "Astrolab Support",
+      "email": "support@astrolableads.com",
+      "url": "https://astrolableads.com"
+    }
+  },
+  "servers": [
+    {
+      "url": "https://astrolableads.com",
+      "description": "Astrolab Production Server"
+    }
+  ],
+  "components": {
+    "securitySchemes": {
+      "BearerAuth": {
+        "type": "http",
+        "scheme": "bearer",
+        "description": "Scoped Astrolab API Key (ast_live_...)"
+      }
+    }
+  },
+  "security": [
+    {
+      "BearerAuth": []
+    }
+  ],
+  "paths": {
+    "/mcp": {
+      "post": {
+        "operationId": "callAstrolabMcpTool",
+        "summary": "Invoke an Astrolab MCP tool via JSON-RPC 2.0",
+        "description": "Supports methods: initialize, tools/list, and tools/call (astrolab_get_balance, astrolab_estimate_coverage, astrolab_search_leads, astrolab_list_delivered).",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "required": ["jsonrpc", "id", "method"],
+                "properties": {
+                  "jsonrpc": { "type": "string", "enum": ["2.0"] },
+                  "id": { "type": "integer", "example": 1 },
+                  "method": {
+                    "type": "string",
+                    "enum": ["initialize", "tools/list", "tools/call"]
+                  },
+                  "params": {
+                    "type": "object",
+                    "properties": {
+                      "name": {
+                        "type": "string",
+                        "enum": [
+                          "astrolab_get_balance",
+                          "astrolab_estimate_coverage",
+                          "astrolab_search_leads",
+                          "astrolab_list_delivered"
+                        ]
+                      },
+                      "arguments": {
+                        "type": "object",
+                        "properties": {
+                          "country": { "type": "string", "enum": ["SA", "AE", "JO", "EG", "QA", "KW", "BH", "OM"] },
+                          "city": { "type": "string" },
+                          "niche": { "type": "string" },
+                          "limit": { "type": "integer", "minimum": 1, "maximum": 50 },
+                          "request_id": { "type": "string" },
+                          "hasEmailOnly": { "type": "boolean" },
+                          "hasWebsiteOnly": { "type": "boolean" }
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "JSON-RPC 2.0 tool execution response"
+          },
+          "401": {
+            "description": "Missing or invalid ast_live_ API key"
+          }
+        }
+      }
+    }
+  }
+}

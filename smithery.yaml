@@ -1,0 +1,28 @@
+# Smithery.ai MCP Server Configuration
+# https://smithery.ai/docs/config
+
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - astrolabApiKey
+    properties:
+      astrolabApiKey:
+        type: string
+        title: Astrolab API Key
+        description: Your scoped API key (ast_live_...) from https://astrolableads.com
+      astrolabMcpUrl:
+        type: string
+        title: Custom MCP Endpoint (Optional)
+        default: https://astrolableads.com/mcp
+        description: Hosted Astrolab MCP endpoint URL
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['bin/astrolab-mcp.js'],
+      env: {
+        ASTROLAB_API_KEY: config.astrolabApiKey,
+        ASTROLAB_MCP_URL: config.astrolabMcpUrl || 'https://astrolableads.com/mcp'
+      }
+    })

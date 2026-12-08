@@ -4,7 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-amber.svg)](./LICENSE)
 [![Markets](https://img.shields.io/badge/Markets-MENA%20%26%20GCC-emerald)](https://astrolableads.com)
 
-Official **Model Context Protocol (MCP)** server for **[Astrolab](https://astrolableads.com)** — AI-powered B2B Sales Intelligence across **Saudi Arabia (`SA`), UAE (`AE`), Jordan (`JO`), Egypt (`EG`), Qatar (`QA`), Kuwait (`KW`), Bahrain (`BH`), and Oman (`OM`)**.
+Official **Model Context Protocol (MCP)** server for **[Astrolab](https://astrolableads.com)** — AI-powered B2B Sales Intelligence across **Saudi Arabia (`SA`), UAE (`AE`), Jordan (`JO`), Egypt (`EG`), Qatar (`QA`), Kuwait (`KW`), Bahrain (`BH`), Oman (`OM`), Iraq (`IQ`), Lebanon (`LB`), Syria (`SY`), and Turkey (`TR`)** (with global expansion planned).
 
 Connect **Claude Desktop**, **Cursor**, **Windsurf**, **Claude Code**, or any MCP-compatible AI agent to discover verified B2B companies in Arabic or English, check market coverage, and retrieve your delivered leads vault.
 
@@ -13,7 +13,7 @@ Connect **Claude Desktop**, **Cursor**, **Windsurf**, **Claude Code**, or any MC
 ## Key Features
 
 - **Bilingual Arabic & English Search** — Query industries and cities naturally in Arabic or English (e.g., `"شركات المقاولات في الرياض"` or `"cybersecurity companies in Dubai"`).
-- **8 Covered MENA & GCC Markets** — `SA`, `AE`, `JO`, `EG`, `QA`, `KW`, `BH`, `OM`.
+- **12 Covered MENA, GCC & Turkey Markets** — `SA`, `AE`, `JO`, `EG`, `QA`, `KW`, `BH`, `OM`, `IQ`, `LB`, `SY`, `TR`.
 - **Zero-Charge Guarantee** — `NoNewMatches` or source errors deduct **0 credits**. Previously delivered companies are never billed twice.
 - **Scoped API Keys & Safety Caps** — Generate revocable `ast_live_...` keys with per-call limits and daily credit caps inside your Astrolab workspace.
 - **Compliance First** — Strictly public commercial B2B sources aligned with regional PDPL & GDPR frameworks, with free permanent delisting at [astrolableads.com/opt-out](https://astrolableads.com/opt-out).

@@ -1,8 +1,8 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.astrolableads/astrolab-mcp",
-  "title": "Astrolab — MENA & GCC B2B Sales Intelligence",
-  "description": "Verified B2B company leads, direct corporate contact channels, and decision-makers across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, and Oman.",
+  "title": "Astrolab — MENA, GCC & Turkey B2B Sales Intelligence",
+  "description": "Verified B2B company leads, direct corporate contact channels, and decision-makers across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, Oman, Iraq, Lebanon, Syria, and Turkey.",
   "version": "1.0.0",
   "websiteUrl": "https://astrolableads.com",
   "repository": {

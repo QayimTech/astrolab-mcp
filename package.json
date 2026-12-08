@@ -1,7 +1,7 @@
 {
   "name": "astrolab-mcp",
   "version": "1.0.0",
-  "description": "Official Model Context Protocol (MCP) server for Astrolab — Verified MENA & GCC B2B Sales Intelligence across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, and Oman.",
+  "description": "Official Model Context Protocol (MCP) server for Astrolab — Verified MENA, GCC & Turkey B2B Sales Intelligence across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, Oman, Iraq, Lebanon, Syria, and Turkey.",
   "type": "module",
   "main": "./bin/astrolab-mcp.js",
   "bin": {
@@ -28,6 +28,10 @@
     "saudi-arabia",
     "uae",
     "jordan",
+    "iraq",
+    "lebanon",
+    "syria",
+    "turkey",
     "ai-agents"
   ],
   "author": "Astrolab Team <support@astrolableads.com>",

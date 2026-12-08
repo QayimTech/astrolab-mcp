@@ -3,7 +3,7 @@
   "info": {
     "title": "Astrolab MENA & GCC B2B Sales Intelligence API (MCP JSON-RPC)",
     "version": "2.2.0",
-    "description": "Search and retrieve verified B2B commercial contacts across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, and Oman. Strictly public commercial B2B records aligned with PDPL and GDPR.",
+    "description": "Search and retrieve verified B2B commercial contacts across Saudi Arabia, UAE, Jordan, Egypt, Qatar, Kuwait, Bahrain, Oman, Iraq, Lebanon, Syria, and Turkey. Strictly public commercial B2B records aligned with PDPL and GDPR.",
     "contact": {
       "name": "Astrolab Support",
       "email": "support@astrolableads.com",
@@ -65,7 +65,7 @@
                       "arguments": {
                         "type": "object",
                         "properties": {
-                          "country": { "type": "string", "enum": ["SA", "AE", "JO", "EG", "QA", "KW", "BH", "OM"] },
+                          "country": { "type": "string", "enum": ["SA", "AE", "JO", "EG", "QA", "KW", "BH", "OM", "IQ", "LB", "SY", "TR"] },
                           "city": { "type": "string" },
                           "niche": { "type": "string" },
                           "limit": { "type": "integer", "minimum": 1, "maximum": 50 },
